@@ -1,0 +1,6 @@
+{
+  "name": "Zynora - Online Shop",
+  "description": "Zynora Online Shop - Premium Bangladeshi E-Commerce store featuring Express Checkout, Baby & Kids Dresses, Ladies & Gent Fashion, Cash on Delivery, bKash & Nagad payments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 80" width="100%" height="100%">
+  <defs>
+    <linearGradient id="nagadGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7931E" />
+      <stop offset="50%" stop-color="#F15A24" />
+      <stop offset="100%" stop-color="#E01E26" />
+    </linearGradient>
+  </defs>
+  <g transform="translate(10, 8)">
+    <!-- Nagad Flame Swirl Logo Mark -->
+    <g transform="translate(30, 32)">
+      <!-- Outer Flame Swirls -->
+      <path d="M 0,-26 C 18,-26 28,-14 26,4 C 24,20 10,26 -2,24 C -18,22 -26,8 -22,-8 C -18,-22 -8,-26 0,-26 Z" fill="url(#nagadGrad)" />
+      <path d="M -12,-16 C 6,-24 22,-10 18,8 C 14,22 -4,22 -14,12 C -22,2 -18,-12 -12,-16 Z" fill="#E01E26" />
+      <path d="M 4,-18 C 16,-16 22,-2 16,10 C 10,20 -4,16 -10,8 C -14,-2 -4,-16 4,-18 Z" fill="#F7931E" />
+      <!-- Center Disc -->
+      <circle cx="-1" cy="0" r="9" fill="#FFFFFF" />
+      <circle cx="-1" cy="0" r="4" fill="#E01E26" />
+    </g>
+
+    <!-- Nagad Bangla Text "নগদ" -->
+    <text x="75" y="46" font-family="'Hind Siliguri', 'Noto Sans Bengali', sans-serif" font-size="42" font-weight="900" fill="#E01E26" letter-spacing="1">নগদ</text>
+    
+    <!-- Tagline -->
+    <text x="76" y="61" font-family="'Hind Siliguri', 'Noto Sans Bengali', sans-serif" font-size="10" font-weight="700" fill="#666666">ডাক বিভাগের ডিজিটাল লেনদেন</text>
+  </g>
+</svg>
